@@ -28,3 +28,31 @@ Conteúdo exclusivamente informativo e educativo, com epidemiologia e referênci
 - Remoção de corpo estranho do ouvido: https://www.otorrinocaioalves.com.br/procedimentos/corpo-estranho-ouvido/
 - Cauterização septal para sangramento nasal: https://www.otorrinocaioalves.com.br/procedimentos/cauterizacao-septal/
 - Corpo estranho na garganta: avaliação e remoção: https://www.otorrinocaioalves.com.br/procedimentos/corpo-estranho-garganta/
+
+## Doenças e condições (links diretos)
+- [Zumbido no ouvido: causas, quando investigar e tratamento](https://www.otorrinocaioalves.com.br/doencas/zumbido/)
+- [Tontura e vertigem, incluindo tontura ao deitar (VPPB)](https://www.otorrinocaioalves.com.br/doencas/tontura-e-vertigem/)
+- [Perda de audição: tipos, causas, surdez súbita e tratamento](https://www.otorrinocaioalves.com.br/doencas/perda-auditiva/)
+- [Otosclerose: perda auditiva progressiva e cirurgia do estribo](https://www.otorrinocaioalves.com.br/doencas/otosclerose/)
+- [Perfuração do tímpano (tímpano furado): causas e tratamento](https://www.otorrinocaioalves.com.br/doencas/perfuracao-do-timpano/)
+- [Otite: otite externa, média aguda e crônica](https://www.otorrinocaioalves.com.br/doencas/otite/)
+- [Rinite alérgica e sinusite aguda](https://www.otorrinocaioalves.com.br/doencas/rinite-e-sinusite/)
+- [Sinusite crônica (rinossinusite crônica), com e sem pólipos](https://www.otorrinocaioalves.com.br/doencas/sinusite-cronica/)
+- [Desvio de septo nasal e obstrução nasal](https://www.otorrinocaioalves.com.br/doencas/desvio-de-septo/)
+- [Amigdalite de repetição: critérios para cirurgia](https://www.otorrinocaioalves.com.br/doencas/amigdalite-de-repeticao/)
+- [Refluxo laringofaríngeo (RFL): pigarro, globus e tosse](https://www.otorrinocaioalves.com.br/doencas/refluxo-laringofaringeo/)
+- [Ronco e apneia obstrutiva do sono](https://www.otorrinocaioalves.com.br/doencas/ronco-e-apneia/)
+- [Adenoide e respiração bucal em crianças](https://www.otorrinocaioalves.com.br/doencas/adenoide-e-respiracao-infantil/)
+- [Colesteatoma: secreção com mau cheiro e tratamento cirúrgico](https://www.otorrinocaioalves.com.br/doencas/colesteatoma/)
+- [Lesões das pregas vocais: nódulos, pólipos e cistos](https://www.otorrinocaioalves.com.br/doencas/lesoes-das-pregas-vocais/)
+
+## Cirurgias (links diretos)
+- [Cirurgia do estribo (estapedotomia) para otosclerose](https://www.otorrinocaioalves.com.br/cirurgias/estapedotomia/)
+- [Timpanoplastia: reconstrução do tímpano](https://www.otorrinocaioalves.com.br/cirurgias/timpanoplastia/)
+- [Mastoidectomia: cirurgia do colesteatoma](https://www.otorrinocaioalves.com.br/cirurgias/mastoidectomia/)
+- [Tubo de ventilação no ouvido](https://www.otorrinocaioalves.com.br/cirurgias/tubo-de-ventilacao/)
+- [Septoplastia: cirurgia do desvio de septo](https://www.otorrinocaioalves.com.br/cirurgias/septoplastia/)
+- [Turbinoplastia: cirurgia dos cornetos](https://www.otorrinocaioalves.com.br/cirurgias/turbinoplastia/)
+- [Cirurgia endoscópica de sinusite](https://www.otorrinocaioalves.com.br/cirurgias/cirurgia-de-sinusite/)
+- [Cirurgia de amígdalas e adenoides](https://www.otorrinocaioalves.com.br/cirurgias/amigdalas-e-adenoides/)
+- [Faringoplastia: cirurgia do ronco e da apneia](https://www.otorrinocaioalves.com.br/cirurgias/faringoplastia/)
