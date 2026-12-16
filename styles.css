@@ -294,3 +294,7 @@ footer p { margin: 4px 0; }
 
 /* links dentro do texto de cartao: sem negrito */
 .card p a, .card li a, .card .faq-a a { font-weight: 400; }
+
+/* bloco unico de referencias no fim da pagina */
+.referencias { margin: 26px 0 0; padding-top: 12px; border-top: 1px solid var(--borda); }
+.referencias .fonte-nota { margin: 0 0 6px; }
