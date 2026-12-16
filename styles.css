@@ -278,3 +278,5 @@ footer p { margin: 4px 0; }
 .cta-box .cta-aviso { font-size: 13px; color: #B9CBD2; margin: 14px 0 0; }
 
 @media (max-width: 700px) { .hero-onde { font-size: 13px; line-height: 1.55; } }
+
+.fonte-nota a { color: var(--copper); display: inline-block; padding: 11px 2px; margin: -11px -2px; }
