@@ -281,3 +281,13 @@ footer p { margin: 4px 0; }
 @media (max-width: 700px) { .hero-onde { font-size: 13px; line-height: 1.55; } }
 
 .fonte-nota a { color: var(--copper); display: inline-block; padding: 11px 2px; margin: -11px -2px; }
+
+/* bloco de autor */
+.autor { display: flex; gap: 18px; align-items: flex-start; }
+.autor img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; }
+.autor-nome { font-family: var(--font-titulo); font-size: 23px; font-weight: 600; color: var(--petrol); margin: 0 0 2px; }
+.autor-linha { font-size: 12.5px; letter-spacing: .04em; color: #4E6068; margin: 0 0 10px; }
+.autor p { margin: 0 0 8px; font-size: 14.5px; line-height: 1.55; }
+.autor-rev { font-size: 12.5px; color: #4E6068; margin: 10px 0 0; }
+.autor a { color: var(--copper); }
+@media (max-width: 640px) { .autor { flex-direction: column; gap: 12px; } }
