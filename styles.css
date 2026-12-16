@@ -212,7 +212,7 @@ details.faq .faq-a { padding: 0 0 14px 22px; font-size: 14.5px; color: var(--tex
 .secao.depoimentos { width: 100%; }
 .secao > h2 { font-family: var(--font-titulo); font-size: 32px; font-weight: 600; color: var(--petrol); margin: 0 0 6px; text-align: center; }
 .secao > p.secao-sub { text-align: center; color: var(--texto-suave); font-size: 15px; margin: 0 auto 22px; max-width: 620px; }
-.banda-stats { background: var(--petrol-escuro); margin-top: 34px; padding: 34px 20px 30px; }
+.banda-stats { background: var(--petrol-escuro); margin-top: 34px; padding: 34px 20px 30px; border-radius: 18px; }
 .banda-stats .estudos .stat { background: rgba(243,237,226,.06); border-color: rgba(243,237,226,.16); }
 .banda-stats .stat .lbl { color: #D8E2E6; }
 .banda-stats .stat .num { color: var(--copper-claro); }
