@@ -54,7 +54,7 @@ nav.menu a.cta-menu:hover { background: var(--copper-claro); }
 .hero { background: var(--petrol); color: var(--sand); text-align: center; padding: 56px 24px 52px; display: flex; flex-direction: column; align-items: center; }
 .hero-simbolo { width: 140px; height: auto; margin-bottom: 24px; }
 .hero-nome { margin: 0 0 10px; font-family: var(--font-titulo); font-size: 44px; font-weight: 600; line-height: 1.1; }
-.hero-especialidade { margin: 0 0 8px; font-size: 14px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--copper-claro); }
+.hero-especialidade { display: block; margin: 0 0 8px; font-size: 14px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--copper-claro); }
 .hero-registro { margin: 0 0 26px; font-size: 13px; letter-spacing: .06em; color: #8FA6B0; }
 .hero-intro { margin: 0 0 30px; max-width: 560px; font-size: 16px; color: #D8E2E6; }
 .hero-cta { display: inline-block; background: var(--copper); color: #fff; font-weight: 600; font-size: 15px; padding: 13px 30px; border-radius: 999px; }
