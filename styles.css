@@ -283,14 +283,14 @@ footer p { margin: 4px 0; }
 .fonte-nota a { color: var(--copper); display: inline-block; padding: 11px 2px; margin: -11px -2px; }
 
 /* bloco de autor */
-.autor { display: flex; gap: 18px; align-items: flex-start; }
-.autor img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; }
-.autor-nome { font-family: var(--font-titulo); font-size: 23px; font-weight: 600; color: var(--petrol); margin: 0 0 2px; }
-.autor-linha { font-size: 12.5px; letter-spacing: .04em; color: #4E6068; margin: 0 0 10px; }
-.autor p { margin: 0 0 8px; font-size: 14.5px; line-height: 1.55; }
-.autor-rev { font-size: 12.5px; color: #4E6068; margin: 10px 0 0; }
+.autor { display: flex; gap: 14px; align-items: flex-start; }
+.autor img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; }
+.autor p { margin: 0 0 6px; font-size: 13px; line-height: 1.5; }
+.autor .autor-nome { font-family: var(--font-titulo); font-size: 17px; font-weight: 600; color: var(--petrol); margin: 0 0 2px; }
+.autor .autor-linha { font-size: 12.5px; letter-spacing: .04em; color: #4E6068; margin: 0 0 8px; }
+.autor .autor-rev { font-size: 12.5px; color: #4E6068; margin: 6px 0 0; }
 .autor a { color: var(--copper); }
-@media (max-width: 640px) { .autor { flex-direction: column; gap: 12px; } }
+@media (max-width: 640px) { .autor { flex-direction: column; gap: 10px; } }
 
 /* links dentro do texto de cartao: sem negrito */
 .card p a, .card li a, .card .faq-a a { font-weight: 400; }
