@@ -239,10 +239,6 @@ footer p { margin: 4px 0; }
   .grid2, .grid3 { grid-template-columns: 1fr; }
   .grid2-trilhas > .minicard:first-child { grid-row: auto; }
 }
-@media (max-width: 400px) {
-  .estudos { grid-template-columns: 1fr; }
-}
-
 @media (max-width: 480px) {
   .hero { padding: 44px 20px 42px; }
   .hero-simbolo { width: 116px; }
@@ -255,6 +251,10 @@ footer p { margin: 4px 0; }
   .estudos { grid-template-columns: 1fr 1fr; }
   .banda-stats .estudos { grid-template-columns: 1fr; }
   .stat .num { font-size: 26px; }
+}
+
+@media (max-width: 400px) {
+  .estudos { grid-template-columns: 1fr; }
 }
 
 /* ---------- carrossel de depoimentos (home) ---------- */
