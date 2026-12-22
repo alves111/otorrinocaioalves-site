@@ -177,7 +177,7 @@ main.conteudo { max-width: 820px; margin: 0 auto; padding: 30px 20px 10px; displ
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .grid2-trilhas > .minicard:first-child { grid-row: span 2; }
 .minicard { background: #fff; border: 1px solid var(--borda); border-radius: 14px; padding: 18px 18px 14px; }
-.minicard h3 a, .minicard h2 a { color: inherit; font-weight: inherit; }
+.minicard h3 a, .minicard h2 a { color: inherit; font-weight: inherit; font-size: inherit; line-height: inherit; }
 .minicard h3 a:hover, .minicard h2 a:hover { text-decoration: underline; }
 .minicard h3,
 .minicard h2 { margin: 0 0 6px; font-size: 16px; color: var(--petrol); font-family: var(--font-titulo); font-size: 21px; font-weight: 600; }
